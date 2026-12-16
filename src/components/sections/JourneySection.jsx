@@ -23,27 +23,14 @@ export default function JourneySection() {
         <section className="journey-section" id="journey">
             <Reveal className="journey-grid">
                 <div>
-                    <span className="accent-label">THE WINNING SEASON</span>
-                    <h2>
-                        THE ROAD
+                   <h2>
+                        UPCOMING
                         <br />
-                        <em>TO THE TITLE.</em>
+                        <em>EVENTS.</em>
                     </h2>
-                    <p>
-                        From his season-six journey with Team Pablo to the live
-                        finale, Nevin's voice carried him to the championship.
-                    </p>
-                </div>
-                <div className="timeline">
-                    {milestones.map((milestone) => (
-                        <div key={milestone.number}>
-                            <span>{milestone.number}</span>
-                            <section>
-                                <b>{milestone.title}</b>
-                                <p>{milestone.description}</p>
-                            </section>
-                        </div>
-                    ))}
+                    <h3>
+                        COMING SOON
+                    </h3>
                 </div>
             </Reveal>
         </section>
