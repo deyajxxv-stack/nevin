@@ -12,7 +12,7 @@ export default function IntroSection() {
                 <div className="intro-copy">
                     <span className="accent-label">MEET NEVIN</span>
                     <p>
-                        I'm <strong>Nevin Adam Garceniego</strong>, a Filipino
+                        <strong>Nevin Adam Garceniego</strong>, a Filipino
                         singer and the 2024 grand champion of The Voice Kids
                         Philippines.
                     </p>
