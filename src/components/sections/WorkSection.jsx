@@ -1,104 +1,59 @@
 import Reveal from "../Reveal.jsx";
-import SectionKicker from "../SectionKicker.jsx";
 
-const projects = [
+const milestones = [
     {
-        className: "p-wide",
-        artClass: "art-one",
-        label: "NVN VISUAL STUDY / 001",
-        title: "Fan edits & visual stories",
-        description: "Frames that capture a feeling.",
-        art: (
-            <div className="poster-words">
-                FEEL
-                <br />
-                <i>THE</i>
-                <br />
-                FRAME.
-            </div>
-        ),
+        year: "2024",
+        title: "TEAM PABLO",
+        description:
+            "Nevin competed on The Voice Kids Philippines Season 6 with coach Pablo.",
     },
     {
-        className: "",
-        artClass: "art-two",
-        label: "TYPE EXPERIMENT / 002",
-        title: "Graphic experiments",
-        description: "Typography, contrast, and form.",
-        art: (
-            <div className="type-poster">
-                TYPE
-                <br />
-                <em>IS</em>
-                <br />
-                ENERGY.
-            </div>
-        ),
+        year: "2024",
+        title: "THE LIVE FINALE",
+        description:
+            "He performed “May Bukas Pa” in the Season 6 grand finale.",
     },
     {
-        className: "",
-        artClass: "art-three",
-        label: "MOTION STUDY / 003",
-        title: "Motion & digital content",
-        description: "Visuals made to move.",
-        art: (
-            <div className="orb">
-                <span>
-                    MOVE
-                    <br />
-                    WITH
-                    <br />
-                    FEELING
-                </span>
-            </div>
-        ),
+        year: "DEC 15, 2024",
+        title: "GRAND CHAMPION",
+        description:
+            "Nevin was crowned The Voice Kids Philippines Season 6 champion.",
     },
 ];
 
 export default function WorkSection() {
     return (
         <section className="work-section" id="work">
-            <SectionKicker number="03" title="SELECTED WORK" />
-            <Reveal className="work-heading">
+            <Reveal className="career-heading">
                 <h2>
-                    MADE TO
-                    <br />
-                    <em>STAND OUT.</em>
+                    CAREER <span>TIMELINE</span>
                 </h2>
-                <p>
-                    A few creative directions, experiments, and visual stories.
-                    Replace these sample tiles with your actual projects.
-                </p>
             </Reveal>
-            <div className="project-grid">
-                {projects.map((project, index) => (
-                    <Reveal
-                        as="a"
-                        className={`project ${project.className}`.trim()}
-                        href="#contact"
-                        key={project.label}
-                    >
-                        <div className={`project-art ${project.artClass}`}>
-                            <span className="art-label">{project.label}</span>
-                            {project.art}
-                            <span className="art-index">
-                                {String(index + 1).padStart(2, "0")}
+            <div className="career-layout">
+                <Reveal as="figure" className="career-portrait">
+                    <img
+                        src={`${import.meta.env.BASE_URL}images/nevin-career-portrait.png`}
+                        alt="Nevin Adam Garceniego in a red suit at The Voice Kids Philippines"
+                        width="768"
+                        height="1024"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                </Reveal>
+                <Reveal as="ol" className="career-timeline">
+                    {milestones.map((milestone) => (
+                        <li
+                            className="career-timeline-item"
+                            key={`${milestone.year}-${milestone.title}`}
+                        >
+                            <span className="career-timeline-year">
+                                {milestone.year}
                             </span>
-                        </div>
-                        <div className="project-caption">
-                            <div>
-                                <h3>{project.title}</h3>
-                                <p>{project.description}</p>
-                            </div>
-                            <b>↗</b>
-                        </div>
-                    </Reveal>
-                ))}
-            </div>
-            <div className="work-bottom">
-                <span>MORE WORK IN THE MAKING</span>
-                <span>
-                    CREATIVITY HAS NO FINAL FORM <b>✳</b>
-                </span>
+                            <h3>{milestone.title}</h3>
+                            <p>{milestone.description}</p>
+                        </li>
+                    ))}
+                </Reveal>
             </div>
         </section>
     );

@@ -1,5 +1,4 @@
 import Reveal from "../Reveal.jsx";
-import SectionKicker from "../SectionKicker.jsx";
 
 export default function ContactSection() {
     function handleSubmit(event) {
@@ -19,7 +18,6 @@ export default function ContactSection() {
 
     return (
         <section className="contact-section" id="contact">
-            <SectionKicker number="06" title="GET IN TOUCH" />
             <Reveal className="contact-head">
                 <div>
                     <span className="accent-label">HAVE AN IDEA IN MIND?</span>
@@ -42,8 +40,27 @@ export default function ContactSection() {
                     </a>
                     <div>
                         <small>FOLLOW / CONNECT</small>
-                        <strong>Instagram&nbsp;&nbsp; ↗</strong>
-                        <strong>TikTok&nbsp;&nbsp; ↗</strong>
+                        <a
+                            href="https://www.facebook.com/nevinadamofficial"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            <strong>Facebook&nbsp;&nbsp; ↗</strong>
+                        </a>
+                        <a
+                            href="https://www.instagram.com/nevinadam12"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            <strong>Instagram&nbsp;&nbsp; ↗</strong>
+                        </a>
+                        <a
+                            href="https://www.tiktok.com/@nevinadamofficial"
+                            target="_blank"
+                            rel="noreferrer"
+                        >
+                            <strong>TikTok&nbsp;&nbsp; ↗</strong>
+                        </a>
                     </div>
                     <span className="signature">
                         NVN<span>®</span>

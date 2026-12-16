@@ -1,56 +1,54 @@
 import Reveal from "../Reveal.jsx";
-import SectionKicker from "../SectionKicker.jsx";
 
 export default function IntroSection() {
     return (
         <section className="intro-section" id="profile">
-            <SectionKicker number="01" title="THE INTRODUCTION" />
             <Reveal className="intro-grid">
                 <h2>
-                    MORE THAN
+                    SINGING
                     <br />
-                    JUST <em>VISUALS.</em>
+                    WITH <em>HEART.</em>
                 </h2>
                 <div className="intro-copy">
-                    <span className="accent-label">A LITTLE ABOUT ME</span>
+                    <span className="accent-label">MEET NEVIN</span>
                     <p>
-                        I'm <strong>Nevin Garceniego</strong> — a creative mind
-                        drawn to visuals, storytelling, and the details that
-                        make an idea memorable.
+                        I'm <strong>Nevin Adam Garceniego</strong>, a Filipino
+                        singer and the 2024 grand champion of The Voice Kids
+                        Philippines.
                     </p>
                     <p>
-                        From fan edits to graphic experiments, I enjoy exploring
-                        different styles and turning inspiration into something
-                        with its own identity.
+                        My journey on the show was shaped by heartfelt
+                        performances, the support of Team Pablo, and a love of
+                        sharing music with people.
                     </p>
-                    <a className="text-link" href="#about">
-                        DISCOVER MY STORY <b>↗</b>
+                    <a className="text-link" href="#moments">
+                        WATCH THE PERFORMANCES <b>↗</b>
                     </a>
                 </div>
             </Reveal>
             <Reveal className="intro-stats">
                 <div>
-                    <strong>01</strong>
+                    <strong>2024</strong>
                     <span>
-                        CREATIVE
+                        SEASON SIX
                         <br />
-                        POINT OF VIEW
+                        GRAND FINALS
                     </span>
                 </div>
                 <div>
-                    <strong>∞</strong>
+                    <strong>WIN</strong>
                     <span>
-                        IDEAS TO
+                        GRAND
                         <br />
-                        EXPLORE
+                        CHAMPION
                     </span>
                 </div>
                 <div>
-                    <strong>NVN</strong>
+                    <strong>PABLO</strong>
                     <span>
-                        ONE PERSONAL
+                        TROPA NI
                         <br />
-                        SIGNATURE
+                        PABLO
                     </span>
                 </div>
             </Reveal>

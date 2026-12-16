@@ -1,39 +1,37 @@
 import Reveal from "../Reveal.jsx";
-import SectionKicker from "../SectionKicker.jsx";
 
 const milestones = [
     {
         number: "01",
-        title: "THE BEGINNING",
-        description: "Curiosity turns into a creative habit.",
+        title: "THE VOICE KIDS / SEASON SIX",
+        description: "Nevin competed on the 2024 season of The Voice Kids Philippines.",
     },
     {
         number: "02",
-        title: "THE EXPLORATION",
-        description: "Finding a style through edits, visuals, and experiments.",
+        title: "TROPA NI PABLO",
+        description: "He competed as part of Team Pablo, mentored by SB19's Pablo.",
     },
     {
         number: "03",
-        title: "WHAT'S NEXT",
-        description: "More ideas. More stories. More things to create.",
+        title: "GRAND CHAMPION",
+        description: "Nevin won the live finale on December 15, 2024.",
     },
 ];
 
 export default function JourneySection() {
     return (
         <section className="journey-section" id="journey">
-            <SectionKicker number="05" title="THE JOURNEY" />
             <Reveal className="journey-grid">
                 <div>
-                    <span className="accent-label">THE NEXT CHAPTER</span>
+                    <span className="accent-label">THE WINNING SEASON</span>
                     <h2>
-                        STILL
+                        THE ROAD
                         <br />
-                        <em>IN MOTION.</em>
+                        <em>TO THE TITLE.</em>
                     </h2>
                     <p>
-                        Every new project is another chance to learn,
-                        experiment, and make something better than the last.
+                        From his season-six journey with Team Pablo to the live
+                        finale, Nevin's voice carried him to the championship.
                     </p>
                 </div>
                 <div className="timeline">

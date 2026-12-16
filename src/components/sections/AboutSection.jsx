@@ -1,48 +1,65 @@
 import Reveal from "../Reveal.jsx";
-import SectionKicker from "../SectionKicker.jsx";
 
-const skills = ["VISUAL DESIGN", "FAN EDITS", "PHOTO / VIDEO", "DIGITAL CONTENT"];
+const skills = ["SINGER", "TEAM PABLO", "THE VOICE KIDS PH", "MAY BUKAS PA"];
+
+const grandFinalsVideo = "V_aAiB7rVsY";
 
 export default function AboutSection() {
     return (
         <section className="about-section" id="about">
-            <SectionKicker number="02" title="THE PROFILE" />
             <Reveal className="about-layout">
                 <div className="portrait-wrap">
                     <div className="portrait-placeholder">
-                        <div className="portrait-initials">
-                            N<span>G</span>
-                        </div>
+                        <img
+                            src={`https://i.ytimg.com/vi/${grandFinalsVideo}/hqdefault.jpg`}
+                            alt="Nevin Garceniego performing May Bukas Pa at The Voice Kids grand finals"
+                            loading="lazy"
+                        />
                         <span className="portrait-note">
-                            YOUR PORTRAIT
+                            MAY BUKAS PA
                             <br />
-                            GOES HERE
+                            GRAND FINALS / 2024
                         </span>
                     </div>
-                    <span className="portrait-tag">FIG. 01 — THE CREATIVE</span>
+                    <a
+                        className="portrait-tag"
+                        href={`https://www.youtube.com/watch?v=${grandFinalsVideo}`}
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        PHOTO: THE VOICE KIDS PHILIPPINES ↗
+                    </a>
                 </div>
                 <div className="about-text">
-                    <span className="accent-label">MEET THE CREATIVE</span>
+                    <span className="accent-label">THE SINGER</span>
                     <h2>
-                        IDEAS WITH
+                        A VOICE WITH
                         <br />
-                        <em>IDENTITY.</em>
+                        <em>HEART.</em>
                     </h2>
                     <p>
-                        Every project starts with curiosity. I like mixing
-                        strong visuals, expressive typography, and a little
-                        experimentation to create work that feels distinct.
+                        Nevin Adam Garceniego is a Filipino singer who became
+                        the Season 6 Grand Champion of The Voice Kids
+                        Philippines in 2024.
                     </p>
                     <p>
-                        This portfolio is a snapshot of my creative journey —
-                        the things I've made, the styles I'm exploring, and the
-                        ideas still taking shape.
+                        As part of Tropa ni Pablo, he reached the live finale
+                        and won with a heartfelt rendition of the classic
+                        Filipino song “May Bukas Pa.”
                     </p>
                     <div className="skills">
                         {skills.map((skill) => (
                             <span key={skill}>{skill}</span>
                         ))}
                     </div>
+                    <a
+                        className="text-link"
+                        href="https://www.pep.ph/news/local/184450/nevin-adam-garceniego-voice-kids-season-six-grand-champion-a755-20241216"
+                        target="_blank"
+                        rel="noreferrer"
+                    >
+                        READ THE WINNER PROFILE <b>↗</b>
+                    </a>
                     <a className="text-link" href="#contact">
                         LET'S CREATE SOMETHING <b>↗</b>
                     </a>

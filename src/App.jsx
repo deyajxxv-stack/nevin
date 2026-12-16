@@ -18,9 +18,9 @@ export default function App() {
                 <Hero />
                 <IntroSection />
                 <AboutSection />
-                <WorkSection />
                 <MomentsSection />
                 <JourneySection />
+                <WorkSection />
                 <ContactSection />
             </main>
             <SiteFooter />

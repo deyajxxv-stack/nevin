@@ -1,4 +1,4 @@
-# Nevin Garceniego® — Creative Portfolio
+# Nevin Adam Garceniego — Singer Portfolio
 
 An editorial-style responsive portfolio built with React and Vite. Vite provides the local development server and production bundler; the published site is static and does not require a Node.js server.
 
@@ -33,7 +33,8 @@ npm run build
 
 ## Personalize
 - Replace `hello@example.com` in `src/components/sections/ContactSection.jsx` with your email.
-- Replace the illustrative project artwork with screenshots or images of your actual work.
+- Update the milestones in `src/components/sections/WorkSection.jsx`.
+- Change the featured photo/video IDs in `src/components/sections/AboutSection.jsx` and `src/components/sections/MomentsSection.jsx`.
 - Edit the bio and project descriptions in `src/components/sections/`.
 - Change the palette and typography in `src/style.css`.
 
