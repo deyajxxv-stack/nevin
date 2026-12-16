@@ -17,7 +17,7 @@ export default function IntroSection() {
                         Philippines.
                     </p>
                     <p>
-                        My journey on the show was shaped by heartfelt
+                        His journey on the show was shaped by heartfelt
                         performances, the support of Team Pablo, and a love of
                         sharing music with people.
                     </p>
