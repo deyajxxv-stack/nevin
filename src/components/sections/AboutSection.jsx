@@ -11,14 +11,15 @@ export default function AboutSection() {
                 <div className="portrait-wrap">
                     <div className="portrait-placeholder">
                         <img
-                            src={`https://i.ytimg.com/vi/${grandFinalsVideo}/hqdefault.jpg`}
-                            alt="Nevin Garceniego performing May Bukas Pa at The Voice Kids grand finals"
+                            src={`${import.meta.env.BASE_URL}images/nevin-live-performance.jpg`}
+                            alt="Nevin Adam Garceniego singing into a microphone on stage"
                             loading="lazy"
+                            decoding="async"
                         />
                         <span className="portrait-note">
-                            MAY BUKAS PA
+                            LIVE PERFORMANCE
                             <br />
-                            GRAND FINALS / 2024
+                            NEVIN ADAM GARCENIEGO
                         </span>
                     </div>
                     <a
@@ -27,7 +28,7 @@ export default function AboutSection() {
                         target="_blank"
                         rel="noreferrer"
                     >
-                        PHOTO: THE VOICE KIDS PHILIPPINES ↗
+                        WATCH THE GRAND FINALS PERFORMANCE ↗
                     </a>
                 </div>
                 <div className="about-text">
