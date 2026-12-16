@@ -3,9 +3,9 @@ import { useState } from "react";
 const navigationLinks = [
     ["HOME", "#home"],
     ["PROFILE", "#about"],
-    ["PROJECTS", "#work"],
+    ["CAREER", "#work"],
     ["PORTFOLIO", "#moments"],
-    ["JOURNEY", "#journey"],
+    ["EVENTS", "#journey"],
     ["CONTACT", "#contact"],
 ];
 
