@@ -98,10 +98,6 @@ export default function ContactSection() {
                     <button type="submit">
                         SEND A MESSAGE <b>↗</b>
                     </button>
-                    <p className="form-note">
-                        This demo form opens your email app. Add your real email
-                        address in the code before publishing.
-                    </p>
                 </form>
             </Reveal>
         </section>
