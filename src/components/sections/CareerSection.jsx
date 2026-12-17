@@ -21,9 +21,9 @@ const milestones = [
     },
 ];
 
-export default function WorkSection() {
+export default function CareerSection() {
     return (
-        <section className="work-section" id="work">
+        <section className="work-section" id="career">
             <Reveal className="career-heading">
                 <h2>
                     CAREER <span>TIMELINE</span>

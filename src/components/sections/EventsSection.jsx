@@ -18,10 +18,10 @@ const milestones = [
     },
 ];
 
-export default function JourneySection() {
+export default function EventsSection() {
     return (
-        <section className="journey-section" id="journey">
-            <Reveal className="journey-grid">
+        <section className="events-section" id="events">
+            <Reveal className="events-grid">
                 <div>
                    <h2>
                         UPCOMING

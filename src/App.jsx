@@ -1,9 +1,9 @@
 import AboutSection from "./components/sections/AboutSection.jsx";
 import ContactSection from "./components/sections/ContactSection.jsx";
 import IntroSection from "./components/sections/IntroSection.jsx";
-import JourneySection from "./components/sections/JourneySection.jsx";
+import EventsSection from "./components/sections/EventsSection.jsx";
 import MomentsSection from "./components/sections/MomentsSection.jsx";
-import WorkSection from "./components/sections/WorkSection.jsx";
+import CareerSection from "./components/sections/CareerSection.jsx";
 import Hero from "./components/Hero.jsx";
 import Loader from "./components/Loader.jsx";
 import SiteFooter from "./components/SiteFooter.jsx";
@@ -19,8 +19,8 @@ export default function App() {
                 <IntroSection />
                 <AboutSection />
                 <MomentsSection />
-                <JourneySection />
-                <WorkSection />
+                <EventsSection />
+                <CareerSection />
                 <ContactSection />
             </main>
             <SiteFooter />
