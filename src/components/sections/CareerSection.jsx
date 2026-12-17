@@ -19,6 +19,12 @@ const milestones = [
         description:
             "Nevin was crowned The Voice Kids Philippines Season 6 champion.",
     },
+    {
+        year: "2025",
+        title: "UMG ARTIST",
+        description:
+            "Nevin was signed to UMG Philippines.",
+    },
 ];
 
 export default function CareerSection() {
