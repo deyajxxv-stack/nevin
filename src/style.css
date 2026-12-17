@@ -45,3 +45,18 @@ footer{padding:25px 5.5%;display:flex;justify-content:space-between;align-items:
 .nav a{font-size:11px}
 @media(max-width:850px){.nav a{font-size:9px}}
 @media(max-width:650px){.nav a{font-size:11px}}
+.nav-socials{display:none}
+@media(max-width:650px){
+    .topbar.menu-open{background:transparent;backdrop-filter:none;border-color:transparent}
+    .topbar.menu-open .brand,.topbar.menu-open .menu{position:relative;z-index:2}
+    .topbar.menu-open .hire{visibility:hidden}
+    .nav.open{position:fixed;inset:0;z-index:1;display:flex;width:100%;height:100vh;height:100dvh;justify-content:center;align-items:center;gap:26px;padding:90px 24px 40px;background:#08080b}
+    .nav.open>a{font-size:clamp(20px,5vw,26px);letter-spacing:1.2px;color:#f4f2f5}
+    .nav.open>a:hover,.nav.open>a:focus-visible{color:var(--accent-soft)}
+    .nav-socials{display:flex;align-items:center;gap:15px;margin-top:12px}
+    .nav-socials a{display:grid;width:44px;height:44px;place-items:center;border:1px solid #ffffff24;border-radius:50%;color:#b4b1bb;transition:color .2s,border-color .2s,background .2s}
+    .nav-socials a:hover,.nav-socials a:focus-visible{border-color:var(--accent);background:#4f8dff1a;color:var(--accent-soft)}
+    .nav-socials svg{width:19px;height:19px;fill:currentColor}
+    .nav-socials a:nth-child(2) svg{fill:none;stroke:currentColor;stroke-width:1.8}
+    .nav-socials .social-icon-dot{fill:currentColor;stroke:none}
+}
